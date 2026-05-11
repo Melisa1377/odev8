@@ -1,4 +1,7 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ldut4L8y)
+Site Linki
+https://melisa1377.github.io/odev8/
+
+
 # Ödev 8: Temel JavaScript
 
 Boş bir HTML sayfası oluşturacak ve bu sayfaya bir JavaScript dosyası bağlayacaksınız. JavaScript dosyası içinde aşağıdaki görevleri sırasıyla gerçekleştireceksiniz. Her görevin çıktısını `console.log()` ile konsola yazdıracaksınız.
